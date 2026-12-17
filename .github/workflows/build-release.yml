@@ -55,7 +55,7 @@ jobs:
           move build/bin/${{matrix.configuration}}/PhysXFoundation_32.dll ./assets/bin
 
       - name: Upload ${{matrix.configuration}}-binaries
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v6
         with:
           name: ${{matrix.configuration}}-binaries
           path: |
